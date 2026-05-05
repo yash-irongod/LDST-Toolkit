@@ -1,0 +1,53 @@
+=== Task 1: Dynamic Array Simulation ===
+Start -> size=0, capacity=2, array=[]
+append(1) -> size=1, capacity=2, array=[1]
+append(2) -> size=2, capacity=2, array=[1, 2]
+Resize happened: capacity 2 -> 4
+append(3) -> size=3, capacity=4, array=[1, 2, 3]
+append(4) -> size=4, capacity=4, array=[1, 2, 3, 4]
+Resize happened: capacity 4 -> 8
+append(5) -> size=5, capacity=8, array=[1, 2, 3, 4, 5]
+append(6) -> size=6, capacity=8, array=[1, 2, 3, 4, 5, 6]
+append(7) -> size=7, capacity=8, array=[1, 2, 3, 4, 5, 6, 7]
+append(8) -> size=8, capacity=8, array=[1, 2, 3, 4, 5, 6, 7, 8]
+Resize happened: capacity 8 -> 16
+append(9) -> size=9, capacity=16, array=[1, 2, 3, 4, 5, 6, 7, 8, 9]
+append(10) -> size=10, capacity=16, array=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+append(11) -> size=11, capacity=16, array=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+append(12) -> size=12, capacity=16, array=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+pop() -> removed 12, size=11, capacity=16, array=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+pop() -> removed 11, size=10, capacity=16, array=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+pop() -> removed 10, size=9, capacity=16, array=[1, 2, 3, 4, 5, 6, 7, 8, 9]
+
+=== Task 2A: Singly Linked List ===
+After insert_at_beginning(3): 3
+After insert_at_end(3): 3 -> 3
+delete_by_value(3): Deleted one node
+After delete: 3
+
+=== Task 2B: Doubly Linked List ===
+Initial list: 10 <-> 20 <-> 30 <-> 40
+insert_after_node(20, 25): Success
+After insert: 10 <-> 20 <-> 25 <-> 30 <-> 40
+delete_at_position(1): Success
+After deleting position 1: 10 <-> 25 <-> 30 <-> 40
+delete_at_position(last): Success
+After deleting last position: 10 <-> 25 <-> 30
+
+=== Task 3A: Stack using Singly Linked List ===
+Initial stack empty? True
+After pushes -> size=3, peek=15
+pop() -> 15
+After pop -> size=2, peek=10
+
+=== Task 3B: Queue using Singly Linked List ===
+Initial queue empty? True
+After enqueues -> size=3, front=100
+dequeue() -> 100
+After dequeue -> size=2, front=200
+
+=== Task 4: Balanced Parentheses Checker ===
+([]) -> Balanced
+([)] -> Not balanced
+((( -> Not balanced
+"" -> Balanced
